@@ -1,0 +1,15 @@
+Source: annotate-notes
+Section: office
+Priority: optional
+Maintainer: Annotate Notes Developers <maintainer@example.invalid>
+Build-Depends: debhelper-compat (= 13), dh-meson, meson, ninja-build, pkg-config,
+ libgtk-4-dev, libsqlite3-dev, libcairo2-dev, libpango1.0-dev
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+
+Package: annotate-notes
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: Editorial desktop notes with visual annotations
+ A native GTK4 application written in C for notes, text highlights,
+ callout annotations, connectors, and PDF export.

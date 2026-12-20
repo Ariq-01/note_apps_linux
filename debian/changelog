@@ -1,0 +1,5 @@
+annotate-notes (1.0.0-1) unstable; urgency=medium
+
+  * Initial Debian package.
+
+ -- Annotate Notes Developers <maintainer@example.invalid>  Thu, 17 Dec 2026 10:00:00 +0000

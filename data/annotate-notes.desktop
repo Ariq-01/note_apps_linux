@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Annotate Notes
+Comment=Editorial notes with highlights and callouts
+Exec=annotate-notes
+Icon=annotate-notes
+Terminal=false
+Type=Application
+Categories=Office;Utility;
